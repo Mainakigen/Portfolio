@@ -8,6 +8,9 @@ yarn-error.log
 out/
 .vercel/
 
+# TypeScript
+*.tsbuildinfo
+
 # Environment files
 .env*
 .env.local
