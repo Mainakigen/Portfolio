@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.pnpm-debug/
+yarn-error.log
+
+# Build output
+.next/
+out/
+.vercel/
+
+# Environment files
+.env*
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sln
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
