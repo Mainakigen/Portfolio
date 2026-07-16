@@ -6,8 +6,8 @@ import { Inter } from "next/font/google";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Data Engineer & Analyst Portfolio",
-  description: "Portfolio showcasing data engineering and analysis projects",
+  title: "Titus Maina | Data Engineer & Analyst",
+  description: "Portfolio of Titus Maina — Data Engineer specializing in automated pipelines, analytics-ready data models, and business intelligence solutions.",
 };
 
 export default function RootLayout({

@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Project } from "@/data/projects";
+import { ProjectGallery } from "@/components/project-gallery";
 
 interface ProjectDetailProps {
   project: Project;
@@ -40,6 +41,11 @@ export function ProjectDetail({ project, onClose }: ProjectDetailProps) {
         </Button>
 
         <Card>
+          {project.images && project.images.length > 0 && (
+            <div className="p-6 pb-0">
+              <ProjectGallery images={project.images} title={project.title} />
+            </div>
+          )}
           <CardHeader>
             <CardTitle className="text-2xl">{project.title}</CardTitle>
             <CardDescription className="text-base">{project.description}</CardDescription>
